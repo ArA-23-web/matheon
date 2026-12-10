@@ -669,4 +669,28 @@ function syncSolidControls(){let t=document.getElementById('solidType').value;le
 // Interactive discovery tools
 function runMonty(switchDoor){let wins=0;for(let i=0;i<1000;i++){const prize=Math.floor(Math.random()*3),pick=Math.floor(Math.random()*3);if(switchDoor ? pick!==prize : pick===prize) wins++; }const el=document.getElementById('montyOutput');el.innerHTML=`نتیجه: <b>${wins} برد از ۱۰۰۰ بار</b> (${(wins/10).toFixed(1)}٪). ${switchDoor?'با تعویض، شانس نظری برد ۲/۳ است.':'بدون تعویض، شانس نظری برد ۱/۳ است.'}`;}
 function showHotelHint(){document.getElementById('hotelHint').innerHTML='راهنمایی: مهمان فعلی اتاق n را به اتاق 3n منتقل کن. اتاق‌هایی که شماره‌شان مضرب ۳ نیست برای مهمانان تازه آزاد می‌مانند؛ آن‌ها را می‌توان با شماره‌گذاری تازه به مهمانان جدید اختصاص داد.';}
-function drawFibonacci(){const c=document.getElementById('fibCanvas');if(!c)return;const x=c.getContext('2d'),w=c.
+function drawFibonacci(){const c=document.getElementById('fibCanvas');if(!c)return;const x=c.getContext('2d'),w=c.width,h=c.height;
+ x.clearRect(0,0,w,h);x.save();x.translate(w/2,h/2);x.strokeStyle='#62b6ff';x.lineWidth=2;x.fillStyle='rgba(74,144,226,.08)';
+ // Draw a readable Fibonacci-style spiral using quarter-circle arcs.
+ const sizes=[8,8,16,24,40,64,104,168];let px=0,py=0,dir=0,scale=.78;
+ let boxes=[[0,0,8,8]];
+ for(let i=2;i<sizes.length;i++){let a=sizes[i-1]*scale,b=sizes[i-2]*scale;let q;
+  if(i%4===2)q=[px-a,py-b,a,b];else if(i%4===3)q=[px-b,py-a,b,a];else if(i%4===0)q=[px,py-a,a,b];else q=[px-a,py,b,a];
+  boxes.push(q);px=q[0];py=q[1];
+ }
+ // Center and scale the arc sequence so it remains inside the canvas.
+ const r=Math.min(w/2.7,h/2.7);x.beginPath();
+ for(let i=0;i<8;i++){const rr=Math.max(5,Math.min(r,8*Math.pow(1.62,i)*.42));const a=i*Math.PI/2;x.arc(0,0,rr,a,a+Math.PI/2);}
+ x.stroke();x.restore();
+}
+function drawSierpinski(level){const c=document.getElementById('sierpinskiCanvas');if(!c)return;const ctx=c.getContext('2d'),w=c.width,h=c.height;
+ ctx.clearRect(0,0,w,h);const A=[w/2,18],B=[24,h-18],C=[w-24,h-18];
+ function tri(a,b,c,n){if(n===0){ctx.beginPath();ctx.moveTo(...a);ctx.lineTo(...b);ctx.lineTo(...c);ctx.closePath();ctx.fillStyle='#438cff';ctx.fill();return;}
+ const ab=[(a[0]+b[0])/2,(a[1]+b[1])/2],bc=[(b[0]+c[0])/2,(b[1]+c[1])/2],ca=[(c[0]+a[0])/2,(c[1]+a[1])/2];tri(a,ab,ca,n-1);tri(ab,b,bc,n-1);tri(ca,bc,c,n-1);}
+ tri(A,B,C,Math.max(0,Math.min(7,level|0)));const info=document.getElementById('sierInfo');if(info)info.textContent='مرحلهٔ '+String(level).replace(/[0-9]/g,d=>'۰۱۲۳۴۵۶۷۸۹'[+d]);
+}
+function initDiscoveryDrawings(){drawFibonacci();const slider=document.getElementById('sierLevel');drawSierpinski(slider?+slider.value:5);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initDiscoveryDrawings);else initDiscoveryDrawings();
+</script>
+</body>
+</html>
