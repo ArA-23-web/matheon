@@ -56,19 +56,6 @@ footer{border-top:1px solid #ffffff12;padding:25px clamp(18px,5vw,76px);color:va
 /* Math World discovery expansion */
 .discovery-block{margin:28px 0}.discovery-block>h2{font-size:21px;margin:0 0 8px}.discovery-lead{color:var(--muted);font-size:12px;margin:0 0 16px}.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.time-item{padding:16px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,#14233b,#0e1728);position:relative}.time-item b{color:var(--cyan);font-size:12px}.time-item h3{font-size:14px;margin:6px 0}.time-item p{font-size:11px;color:var(--muted);margin:0}.discovery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.experiment{padding:18px}.experiment h3{margin:0 0 8px}.experiment p{font-size:12px;color:var(--muted)}.experiment-output{padding:12px;background:#091426;border:1px solid #263d60;border-radius:12px;margin:12px 0;color:#cce0ff;font-size:12px;min-height:48px}.visual-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.visual-card{padding:17px}.visual-card h3{font-size:15px;margin:0 0 6px}.visual-card p{font-size:11px;color:var(--muted)}.visual-card canvas{width:100%;height:220px;background:#091426;border:1px solid #263d60;border-radius:12px;display:block}.timeline-note{font-size:11px;color:var(--muted);margin-top:10px}@media(max-width:900px){.timeline{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.discovery-grid,.visual-grid{grid-template-columns:1fr}.timeline{grid-template-columns:1fr 1fr}}
 
-
-/* MATHEON NEWS + repaired visual modules */
-to{transform:translateX(-100%)}}
-.news-controls{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
-.news-card{background:#101a2d;border:1px solid #263d60;border-radius:14px;padding:14px;margin:10px 0}
-.news-card small{color:#8fa9ce}.news-card h3{margin:5px 0;font-size:16px}.news-card p{color:#b4c5df;font-size:13px;margin:4px 0 8px}
-.news-form{display:grid;gap:9px;background:#0d192c;border:1px solid #263d60;border-radius:14px;padding:14px;margin:14px 0}
-.news-form[hidden]{display:none!important}
-.news-form input,.news-form textarea{width:100%;background:#081426;color:#eef5ff;border:1px solid #304766;border-radius:9px;padding:10px;font:inherit}
-.news-form textarea{min-height:75px}
-#solidStudio{width:100%;height:auto;min-height:260px;background:radial-gradient(ellipse at 50% 40%,#142b4b,#07111f 72%);border:1px solid #29446b;border-radius:14px;display:block}
-@media(prefers-reduced-motion:reduce){.news-track span{animation:none}}
-
 </style>
 </head>
 <body>
@@ -76,7 +63,7 @@ to{transform:translateX(-100%)}}
 <header class="topbar">
   <div class="brand"><div class="logo">∑</div><span>MATHEON</span></div>
   <nav class="nav" id="nav">
-    <button class="active" data-page="home">خانه</button><button data-page="courses">آموزش</button><button data-page="quiz">آزمون و چالش</button><button data-page="lab">آزمایشگاه</button><button data-page="discover">دنیای ریاضیات</button><button data-page="studio">ماشین‌حساب پیشرفته</button><button data-page="formulas">فرمول‌نامه</button><button data-page="news">MATHEON NEWS</button>
+    <button class="active" data-page="home">خانه</button><button data-page="courses">آموزش</button><button data-page="quiz">آزمون و چالش</button><button data-page="lab">آزمایشگاه</button><button data-page="discover">دنیای ریاضیات</button><button data-page="studio">ماشین‌حساب پیشرفته</button><button data-page="formulas">فرمول‌نامه</button>
   </nav>
   <div class="top-actions"><button class="icon-btn mobile-menu" id="menuBtn" aria-label="منو">☰</button><div class="avatar">م</div></div>
 </header>
@@ -138,7 +125,7 @@ to{transform:translateX(-100%)}}
 
 <section class="page" id="lab">
   <h1 class="page-title">آزمایشگاه ریاضی</h1><p class="page-sub">با تغییر دادن مقدارها، نتیجه را ببین و مفهوم را کشف کن.</p>
-  <div class="lab-tabs"><button class="active" data-lab="fraction">کسرها</button><button data-lab="equation">معادله</button><button data-lab="geometry">هندسهٔ دوبعدی</button><button data-lab="vectors">بردار و مختصات</button><button data-lab="circle">دایره</button><button data-lab="solids">حجم و اجسام سه‌بعدی</button><button data-lab="discovery">کشف ریاضی ✦</button></div>
+  <div class="lab-tabs"><button class="active" data-lab="fraction">کسرها</button><button data-lab="equation">معادله</button><button data-lab="geometry">هندسهٔ دوبعدی</button><button data-lab="vectors">بردار و مختصات</button><button data-lab="circle">دایره</button><button data-lab="solids">حجم و اجسام سه‌بعدی</button></div>
   <div id="labFraction" class="lab-grid">
     <div class="panel"><h3>کاوشگر کسرها</h3><p style="font-size:12px;color:var(--muted)">صورت و مخرج دو کسر را تغییر بده و حاصل جمع را مشاهده کن.</p>
       <div class="lab-control"><label>صورت کسر اول: <b id="n1v">۱</b></label><input id="n1" type="range" min="1" max="9" value="1"></div>
@@ -189,23 +176,6 @@ to{transform:translateX(-100%)}}
   </div>
   <div id="labCircle" class="lab-grid" style="display:none"><div class="panel"><h3>کاوشگر دایره</h3><div class="lab-control"><label>شعاع: <b id="radiusVal">۵</b></label><input id="radius" type="range" min="1" max="10" value="5"></div><svg viewBox="0 0 300 230" width="100%"><circle id="circleShape" cx="145" cy="112" r="65" fill="#438cff22" stroke="#70aaff" stroke-width="2.5"/><line id="circleRadiusLine" x1="145" y1="112" x2="210" y2="112" stroke="#25d6c5" stroke-width="3"/><circle cx="145" cy="112" r="3" fill="white"/><text id="circleRadiusLabel" x="178" y="103" fill="#25d6c5" font-size="12">r</text></svg><p class="lab-note">با تغییر شعاع، اندازهٔ دایره و محاسبات آن تغییر می‌کند.</p></div><div class="panel"><h3>اندازه‌گیری دایره</h3><div class="lab-metrics"><div>قطر<b id="circleD">۱۰</b></div><div>محیط<b id="circleC">۳۱٫۴۲</b></div><div>مساحت<b id="circleA">۷۸٫۵۴</b></div><div>نسبت محیط به قطر<b>π ≈ ۳٫۱۴</b></div></div><p class="lab-note">محیط = ۲πr و مساحت = πr²</p><div class="lab-result" id="circleInsight">قطر همیشه دو برابر شعاع است.</div><p class="lab-note">آزمایش: شعاع را تغییر بده و نسبت محیط به قطر را بررسی کن. این نسبت همواره تقریباً ۳٫۱۴ باقی می‌ماند.</p></div></div>
   <div id="labSolids" class="lab-grid" style="display:none"><div class="panel"><h3>مدل‌ساز اجسام سه‌بعدی</h3><div class="lab-control"><label>نوع جسم</label><select id="solidType"><option value="cube">مکعب</option><option value="cuboid">مکعب‌مستطیل</option><option value="prism">منشور مثلثی</option><option value="cylinder">استوانه</option><option value="cone">مخروط</option><option value="sphere">کره</option></select></div><div class="lab-control"><label>اندازهٔ اول / شعاع: <b id="solidAVal">۴</b></label><input id="solidA" type="range" min="1" max="10" value="4"></div><div class="lab-control"><label>اندازهٔ دوم / ارتفاع: <b id="solidBVal">۶</b></label><input id="solidB" type="range" min="1" max="12" value="6"></div><div class="lab-control"><label>اندازهٔ سوم / طول: <b id="solidCVal">۳</b></label><input id="solidC" type="range" min="1" max="12" value="3"></div><svg id="solidDrawing" viewBox="0 0 300 210" width="100%" aria-label="نمای شماتیک جسم سه‌بعدی"><g id="solidShape" fill="#438cff44" stroke="#83b8ff" stroke-width="2"><path d="M65 70 L165 70 L205 45 L105 45 Z M65 70 L65 150 L165 150 L165 70 M165 70 L205 45 L205 125 L165 150 M65 150 L105 125 L205 125"/></g></svg></div><div class="panel"><h3>حجم و مساحت سطح</h3><div class="lab-result" id="solidFormula">V = a³</div><div class="lab-metrics"><div>حجم<b id="solidVolume">۶۴</b></div><div>مساحت سطح<b id="solidSurface">۹۶</b></div></div><p id="solidExplanation" class="lab-note">برای مکعب با ضلع a: حجم = a³ و مساحت کل = ۶a².</p><p class="lab-note">در این مدل، همهٔ اندازه‌ها بر حسب واحد فرضی هستند. در همهٔ اجسام، دستگیره‌های روشن را با انگشت یا ماوس بکش؛ در استوانه و مخروط شعاع و ارتفاع و در کره شعاع قابل تغییر است تا ابعاد جسم و محاسبات حجم و مساحت سطح تغییر کنند.</p></div></div>
-
-  <div id="labDiscovery" class="lab-grid" style="display:none;grid-template-columns:1fr 1fr">
-    <div class="panel">
-      <h3>کارگاه کشف چندضلعی‌ها</h3>
-      <p class="lab-note">تعداد ضلع‌ها را تغییر بده و ببین با تغییر شکل، تعداد مثلث‌ها و مجموع زاویه‌های داخلی چگونه تغییر می‌کند.</p>
-      <div class="lab-control"><label>تعداد ضلع‌ها: <b id="polyCountVal">۵</b></label><input id="polyCount" type="range" min="3" max="12" value="5"></div>
-      <svg id="polyDiscoverySvg" viewBox="0 0 360 260" class="lab-canvas" aria-label="چندضلعی تعاملی"><g id="polyTriangles"></g><polygon id="polyDiscoveryShape" points="" fill="#438cff22" stroke="#83b8ff" stroke-width="3"/><g id="polyVertices"></g></svg>
-      <div class="lab-metrics"><div>تعداد ضلع‌ها<b id="polySidesOut">۵</b></div><div>تعداد مثلث‌ها<b id="polyTrianglesOut">۳</b></div><div>مجموع زاویه‌ها<b id="polyAngleOut">۵۴۰°</b></div></div>
-    </div>
-    <div class="panel" style="grid-column:1/-1">
-      <h3>چرا این رابطه برقرار است؟</h3>
-      <p class="lab-note">با انتخاب یک رأس و رسم قطرها، یک n-ضلعی محدب به n−۲ مثلث تقسیم می‌شود. چون مجموع زاویه‌های هر مثلث ۱۸۰ درجه است، مجموع زاویه‌های داخلی چندضلعی برابر است با:</p>
-      <div class="lab-result">S = (n − 2) × 180°</div>
-      <p class="lab-note">این کارگاه فقط فرمول را نشان نمی‌دهد؛ با تغییر شکل، شواهد هندسی لازم برای کشف آن را هم نمایش می‌دهد.</p>
-    </div>
-  </div>
-
 </section>
 
 <section class="page" id="discover">
@@ -304,19 +274,6 @@ to{transform:translateX(-100%)}}
   <div class="studio-row"><label class="studio-small">از</label><input class="studio-input" id="solveMin" value="-10"><label class="studio-small">تا</label><input class="studio-input" id="solveMax" value="10"><button class="btn primary" id="solveEquation">یافتن جواب‌ها</button></div>
   <div id="solveOutput" class="lab-result" style="direction:rtl;font-size:15px">معادله‌ای وارد کن.</div><div class="studio-error" id="solveError"></div>
  </div>
-</section>
-
-
-<section class="page" id="news">
- <h1 class="page-title"><span class="gradient">MATHEON NEWS</span> | نبض ریاضیات</h1>
- <p class="page-sub">خبرهای منتخب دنیای ریاضی، رویدادهای علمی و نوشته‌های تحریریهٔ MATHEON.</p>
- <div class="notice">تمام عنوان‌ها و خلاصه‌های خبری MATHEON به زبان فارسی نمایش داده می‌شوند. خبرهای منتخب و پیوند منابع علمی در کنار خبرهایی قرار می‌گیرند که خودت به‌صورت دستی اضافه می‌کنی؛ خبرهای دریافتی نیز فقط در صورت داشتن متن فارسی نمایش داده می‌شوند.</div>
- <div class="news-controls"><button class="btn primary" id="refreshNews" type="button">به‌روزرسانی خبرهای بیرونی</button><button class="btn secondary" id="showNewsForm" type="button">＋ افزودن خبر دستی</button></div>
- <div id="newsStatus" class="timeline-note" aria-live="polite">خبرهای فارسی منتخب آماده‌اند. برای دریافت خبرهای فارسی تازه، دکمهٔ به‌روزرسانی را بزن.</div>
- <form id="newsForm" class="news-form" hidden><h3>انتشار خبر جدید</h3><input id="newsTitle" maxlength="120" placeholder="عنوان خبر" required><input id="newsSource" maxlength="100" placeholder="منبع یا نام نویسنده" required><input id="newsUrl" type="url" placeholder="پیوند منبع (اختیاری)"><textarea id="newsSummary" maxlength="600" placeholder="خلاصهٔ خبر" required></textarea><label><input id="newsBreaking" type="checkbox"> خبر فوری</label><div class="news-controls"><button class="btn primary" type="submit">انتشار خبر</button><button class="btn secondary" id="cancelNews" type="button">انصراف</button></div></form>
- <div id="newsList"></div>
- <h2 class="section-title" style="margin-top:28px">منابع پیشنهادی برای پیگیری</h2>
- <div class="grid"><article class="card"><h3>American Mathematical Society</h3><p>خبرها و گزارش‌های انجمن ریاضی آمریکا.</p><a href="https://www.ams.org/news" target="_blank" rel="noopener">مشاهدهٔ منبع ↗</a></article><article class="card"><h3>Quanta Magazine</h3><p>گزارش‌های علمی دربارهٔ ریاضیات و علوم نظری.</p><a href="https://www.quantamagazine.org/mathematics/" target="_blank" rel="noopener">مشاهدهٔ منبع ↗</a></article><article class="card"><h3>Plus Magazine</h3><p>مقاله‌ها و خبرهای ریاضی با توضیح آموزشی.</p><a href="https://plus.maths.org/" target="_blank" rel="noopener">مشاهدهٔ منبع ↗</a></article></div>
 </section>
 
 <section class="page" id="formulas">
@@ -695,300 +652,4 @@ function syncSolidControls(){let t=document.getElementById('solidType').value;le
 // Interactive discovery tools
 function runMonty(switchDoor){let wins=0;for(let i=0;i<1000;i++){const prize=Math.floor(Math.random()*3),pick=Math.floor(Math.random()*3);if(switchDoor ? pick!==prize : pick===prize) wins++; }const el=document.getElementById('montyOutput');el.innerHTML=`نتیجه: <b>${wins} برد از ۱۰۰۰ بار</b> (${(wins/10).toFixed(1)}٪). ${switchDoor?'با تعویض، شانس نظری برد ۲/۳ است.':'بدون تعویض، شانس نظری برد ۱/۳ است.'}`;}
 function showHotelHint(){document.getElementById('hotelHint').innerHTML='راهنمایی: مهمان فعلی اتاق n را به اتاق 3n منتقل کن. اتاق‌هایی که شماره‌شان مضرب ۳ نیست برای مهمانان تازه آزاد می‌مانند؛ آن‌ها را می‌توان با شماره‌گذاری تازه به مهمانان جدید اختصاص داد.';}
-function drawFibonacci(){const c=document.getElementById('fibCanvas');if(!c)return;const x=c.getContext('2d'),w=c.width,h=c.height;
- x.clearRect(0,0,w,h);x.save();x.translate(w/2,h/2);x.strokeStyle='#62b6ff';x.lineWidth=2;x.fillStyle='rgba(74,144,226,.08)';
- // Draw a readable Fibonacci-style spiral using quarter-circle arcs.
- const sizes=[8,8,16,24,40,64,104,168];let px=0,py=0,dir=0,scale=.78;
- let boxes=[[0,0,8,8]];
- for(let i=2;i<sizes.length;i++){let a=sizes[i-1]*scale,b=sizes[i-2]*scale;let q;
-  if(i%4===2)q=[px-a,py-b,a,b];else if(i%4===3)q=[px-b,py-a,b,a];else if(i%4===0)q=[px,py-a,a,b];else q=[px-a,py,b,a];
-  boxes.push(q);px=q[0];py=q[1];
- }
- // Center and scale the arc sequence so it remains inside the canvas.
- const r=Math.min(w/2.7,h/2.7);x.beginPath();
- for(let i=0;i<8;i++){const rr=Math.max(5,Math.min(r,8*Math.pow(1.62,i)*.42));const a=i*Math.PI/2;x.arc(0,0,rr,a,a+Math.PI/2);}
- x.stroke();x.restore();
-}
-function drawSierpinski(level){const c=document.getElementById('sierpinskiCanvas');if(!c)return;const ctx=c.getContext('2d'),w=c.width,h=c.height;
- ctx.clearRect(0,0,w,h);const A=[w/2,18],B=[24,h-18],C=[w-24,h-18];
- function tri(a,b,c,n){if(n===0){ctx.beginPath();ctx.moveTo(...a);ctx.lineTo(...b);ctx.lineTo(...c);ctx.closePath();ctx.fillStyle='#438cff';ctx.fill();return;}
- const ab=[(a[0]+b[0])/2,(a[1]+b[1])/2],bc=[(b[0]+c[0])/2,(b[1]+c[1])/2],ca=[(c[0]+a[0])/2,(c[1]+a[1])/2];tri(a,ab,ca,n-1);tri(ab,b,bc,n-1);tri(ca,bc,c,n-1);}
- tri(A,B,C,Math.max(0,Math.min(7,level|0)));const info=document.getElementById('sierInfo');if(info)info.textContent='مرحلهٔ '+String(level).replace(/[0-9]/g,d=>'۰۱۲۳۴۵۶۷۸۹'[+d]);
-}
-function initDiscoveryDrawings(){drawFibonacci();const slider=document.getElementById('sierLevel');drawSierpinski(slider?+slider.value:5);}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initDiscoveryDrawings);else initDiscoveryDrawings();
-
-
-// --- MATHEON reliability patch: spatial studio, article reader, discovery redraw and news ---
-(function(){
- const $=id=>document.getElementById(id);
- // Article reader: provide a complete, readable article view for every card key.
- const articleData={
- zero:['چرا عدد صفر این‌قدر مهم است؟','صفر فقط به معنی «هیچ» نیست؛ این عدد جایگاه رقم‌ها را مشخص می‌کند و باعث می‌شود تفاوت ۲۰۵ و ۲۵ روشن باشد. در محور اعداد، صفر مبدأ سنجش فاصله و جهت است. در جمع، صفر عضو خنثی است؛ یعنی افزودن آن عدد را تغییر نمی‌دهد. در ضرب، صفر هر عددی را به صفر تبدیل می‌کند. همین ویژگی‌ها در جبر، مختصات و برنامه‌نویسی اهمیت بنیادی دارند.'],
- nature:['الگوهای مارپیچی در طبیعت','در آرایش برگ‌ها، دانه‌های آفتابگردان و بعضی گل‌ها الگوهای مارپیچی دیده می‌شود. دنبالهٔ فیبوناچی در برخی از این الگوها تقریب مناسبی ارائه می‌کند؛ اما نباید تصور کرد همهٔ گل‌ها یا صدف‌ها دقیقاً از این قانون پیروی می‌کنند. ریاضی به ما کمک می‌کند الگوها را اندازه بگیریم، فرضیه بسازیم و آن را با مشاهده بیازماییم.'],
- hotel:['هتل بی‌نهایت هیلبرت','تصور کن هتلی با بی‌نهایت اتاق دارد و همهٔ اتاق‌ها پر هستند. اگر مهمان تازه‌ای برسد، می‌توان مهمان اتاق ۱ را به اتاق ۲، مهمان اتاق ۲ را به اتاق ۳ و همین‌طور جابه‌جا کرد؛ اتاق ۱ خالی می‌شود. این داستان نشان می‌دهد بی‌نهایت مانند یک عدد معمولی رفتار نمی‌کند و برای فهم آن باید با دقت از مفهوم تناظر استفاده کنیم.'],
- achilles:['آشیل و لاک‌پشت؛ پارادوکس زنون','در روایت زنون، آشیل برای رسیدن به لاک‌پشت باید ابتدا به نقطه‌ای برسد که لاک‌پشت از آن گذشته است؛ اما لاک‌پشت در این فاصله کمی جلوتر می‌رود. این استدلال بی‌نهایت مرحله را مطرح می‌کند. پاسخ ریاضی با مفهوم مجموع دنباله‌های همگرا روشن می‌شود: بی‌نهایت جمله می‌توانند مجموعی محدود داشته باشند.'],
- geometry:['از اندازه‌گیری زمین تا هندسهٔ اقلیدسی','هندسه از نیاز انسان به اندازه‌گیری زمین، ساخت‌وساز و تعیین فاصله‌ها رشد کرد. اهمیت کار اقلیدس فقط گردآوری قضیه‌ها نبود؛ او روشی منظم برای ساختن استدلال از تعریف‌ها و اصل‌ها ارائه کرد. در هندسه، شکل به‌تنهایی کافی نیست؛ باید توضیح دهیم چرا نتیجه همیشه درست است.'],
- crypto:['ریاضی پشت رمزهای دیجیتال','امنیت دیجیتال از ایده‌های ریاضی مانند حساب پیمانه‌ای، اعداد اول و دشواری بعضی محاسبات استفاده می‌کند. در رمزنگاری کلید عمومی، دو کلید مرتبط وجود دارد که یکی برای همگان قابل انتشار است و دیگری محرمانه می‌ماند. جزئیات سامانه‌های واقعی پیشرفته‌اند، اما ایدهٔ پایه نشان می‌دهد نظریهٔ اعداد چگونه به حفاظت از ارتباطات کمک می‌کند.'],
- symmetry:['تقارن؛ زبان پنهان نظم','یک شکل وقتی نسبت به یک تبدیل مشخص تغییر ظاهری نکند، آن تبدیل را تقارن آن شکل می‌نامیم. بازتاب نسبت به خط، دوران حول مرکز و انتقال می‌توانند الگوهای منظم بسازند. تقارن در کاشی‌کاری، معماری، نقش‌های هنری و بررسی شکل‌های هندسی کاربرد دارد.'],
- fractals:['فراکتال‌ها؛ شکل‌هایی در دل شکل‌ها','فراکتال‌ها ساختارهایی‌اند که در آن‌ها الگوهای مشابه در مقیاس‌های گوناگون تکرار می‌شوند. مثلث سیرپینسکی نمونه‌ای آموزشی است: از یک مثلث آغاز می‌کنیم، مثلث میانی را حذف می‌کنیم و این روند را روی مثلث‌های باقی‌مانده ادامه می‌دهیم. با هر مرحله، جزئیات بیشتری پدیدار می‌شود.'],
- algorithms:['الگوریتم‌ها؛ دستورالعمل‌های دقیق برای حل مسئله','الگوریتم مجموعه‌ای مرتب از گام‌هاست که ورودی را می‌گیرد و به خروجی می‌رساند. دستور پخت، روش تقسیم طولانی و جست‌وجو در یک فهرست نمونه‌هایی ساده‌اند. یک الگوریتم خوب باید روشن، محدود و قابل اجرا باشد. در علوم رایانه، ریاضیات به بررسی درستی و کارایی الگوریتم‌ها کمک می‌کند.'],
- games:['ریاضیات در بازی‌ها','در بسیاری از بازی‌ها، شمارش حالت‌ها، احتمال، الگوها و راهبرد نقش دارند. برای تصمیم بهتر می‌توان حالت‌های ممکن را فهرست کرد، احتمال رخدادها را سنجید و از استدلال منطقی کمک گرفت.'],
- graphs:['گراف‌ها؛ ریاضیِ ارتباط‌ها','گراف از رأس‌ها و یال‌ها ساخته می‌شود. رأس‌ها می‌توانند شهرها، افراد یا ایستگاه‌ها باشند و یال‌ها ارتباط میان آن‌ها را نشان دهند. با گراف می‌توان مسیر‌یابی، شبکه‌های اجتماعی و ارتباط میان بخش‌های یک سامانه را مدل کرد.'],
- music:['ریاضیات و موسیقی','ریتم با الگوهای تکرارشونده و تقسیم زمان سروکار دارد. نسبت‌های ساده میان طول سیم‌ها یا بسامد صداها نیز در شناخت فاصله‌های موسیقایی نقش دارند. ریاضی زبان مناسبی برای توصیف نظم و ساختار در موسیقی فراهم می‌کند.'],
- pi:['عدد پی؛ نسبت شگفت‌انگیز دایره','عدد π نسبت محیط هر دایره به قطر آن است و تقریباً برابر ۳٫۱۴۱۵۹ است. این نسبت برای همهٔ دایره‌ها یکسان می‌ماند؛ به همین دلیل در فرمول محیط و مساحت دایره ظاهر می‌شود. رقم‌های اعشاری π بی‌پایان و بدون الگوی تکرار ساده‌اند.'],
- probability:['احتمال، شهود و خطای ذهن','وقتی تعداد آزمایش‌ها کم است، نتیجه ممکن است با انتظار ما تفاوت زیادی داشته باشد. اگر یک سکه را فقط چند بار بیندازیم، ممکن است شیر بیشتر بیاید؛ اما با زیاد شدن تعداد آزمایش‌ها، نسبت نتایج معمولاً به مقدار نظری نزدیک‌تر می‌شود. احتمال نظری و فراوانی تجربی دو نگاه مکمل‌اند.']
- };
- window.openArticle=function(key){const box=$('articleDetail'),text=$('articleText');if(!box||!text)return;const a=articleData[key]||['مقالهٔ ریاضی','این مطلب به‌زودی با توضیح کامل‌تر در MATHEON منتشر می‌شود.'];text.innerHTML='';const h=document.createElement('h2');h.textContent=a[0];const p=document.createElement('p');p.textContent=a[1];p.style.lineHeight='2.2';p.style.whiteSpace='pre-line';text.append(h,p);box.classList.add('show');box.scrollIntoView({behavior:'smooth',block:'start'});};
- // Spatial 3D studio: draw directly on canvas, with drag-to-rotate interaction.
- const canvas=$('solidStudio'),shape=$('studioShape');
- if(canvas&&canvas.getContext){const ctx=canvas.getContext('2d');let yaw=-.55,pitch=.38,drag=null,selected=shape?shape.value:'cube';
- const info={cube:['مکعب','۶ وجه، ۱۲ یال، ۸ رأس','ضلع³'],cuboid:['مکعب‌مستطیل','۶ وجه، ۱۲ یال، ۸ رأس','طول × عرض × ارتفاع'],prism:['منشور مثلثی','۵ وجه، ۹ یال، ۶ رأس','مساحت قاعده × ارتفاع'],pyramid:['هرم چهاروجهی','۴ وجه، ۶ یال، ۴ رأس','یک‌سوم × مساحت قاعده × ارتفاع'],cylinder:['استوانه','۲ قاعدهٔ دایره‌ای و یک سطح جانبی','π × شعاع² × ارتفاع'],cone:['مخروط','یک قاعدهٔ دایره‌ای و یک رأس','⅓ × π × شعاع² × ارتفاع'],sphere:['کره','یک سطح خمیده و بدون یال و رأس','⁴⁄₃ × π × شعاع³']};
- function project(v){let [x,y,z]=v,cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);let X=x*cy-z*sy,Z=x*sy+z*cy,Y=y*cp-Z*sp,D=y*sp+Z*cp;let k=230/(D+4.5);return [310+X*k,205-Y*k,D];}
- function polygon(points,fill,stroke='#91baff'){let q=points.map(project);ctx.beginPath();ctx.moveTo(q[0][0],q[0][1]);q.slice(1).forEach(p=>ctx.lineTo(p[0],p[1]));ctx.closePath();ctx.fillStyle=fill;ctx.fill();ctx.strokeStyle=stroke;ctx.lineWidth=2;ctx.stroke();}
- function line(a,b,color='#a8caff'){let p=project(a),q=project(b);ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.lineTo(q[0],q[1]);ctx.strokeStyle=color;ctx.lineWidth=2.4;ctx.stroke();}
- function draw(){ctx.clearRect(0,0,canvas.width,canvas.height);ctx.save();ctx.strokeStyle='#1b3555';ctx.lineWidth=1;for(let i=0;i<7;i++){ctx.beginPath();ctx.ellipse(310,345,70+i*28,15+i*5,0,0,Math.PI*2);ctx.stroke();}ctx.restore();
- const v=[[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]];
- if(selected==='cube'||selected==='cuboid'){let w=selected==='cube'?1.25:1.55,h=selected==='cube'?1.25:1.05,d=selected==='cube'?1.25:.72;let pts=v.map(([x,y,z])=>[x*w/1.5,y*h/1.5,z*d/1.5]);[[0,1,2,3],[4,5,6,7],[0,1,5,4],[2,3,7,6],[1,2,6,5],[0,3,7,4]].forEach((f,i)=>polygon(f.map(n=>pts[n]),['#28578a88','#1e9caa55','#438cff55','#263f6b88','#315e9a77','#1a7d8b55'][i]));
- }else if(selected==='prism'){let a=[[-1,-.8,-.7],[1,-.8,-.7],[0,1,-.7],[-1,-.8,.7],[1,-.8,.7],[0,1,.7]];[[0,1,2],[3,4,5],[0,1,4,3],[1,2,5,4],[2,0,3,5]].forEach((f,i)=>polygon(f.map(n=>a[n]),['#438cff66','#1a9caa66','#274e7d77','#285d8b77','#246b7977'][i]));
- }else if(selected==='pyramid'){let a=[[-1,-.8,-.8],[1,-.8,-.8],[1,-.8,.8],[-1,-.8,.8],[0,1.25,0]];[[0,1,4],[1,2,4],[2,3,4],[3,0,4],[0,1,2,3]].forEach((f,i)=>polygon(f.map(n=>a[n]),['#438cff77','#1c9caa77','#315e9a77','#246b7977','#1b355f99'][i]));
- }else{let r=.95,h=1.55,N=48;ctx.strokeStyle='#8fc0ff';ctx.fillStyle='#2865a055';ctx.lineWidth=2;ctx.beginPath();for(let i=0;i<=N;i++){let t=i/N*Math.PI*2,p=project([r*Math.cos(t),-h/2,r*Math.sin(t)]);if(!i)ctx.moveTo(...p);else ctx.lineTo(...p)}ctx.stroke();ctx.beginPath();for(let i=0;i<=N;i++){let t=i/N*Math.PI*2,p=project([r*Math.cos(t),h/2,r*Math.sin(t)]);if(!i)ctx.moveTo(...p);else ctx.lineTo(...p)}ctx.stroke();for(let i=0;i< N;i+=4){let t=i/N*Math.PI*2;line([r*Math.cos(t),-h/2,r*Math.sin(t)],selected==='cone'?[0,h/2,0]:[r*Math.cos(t),h/2,r*Math.sin(t)],'#b6d5ff');}if(selected==='sphere'){ctx.beginPath();ctx.ellipse(310,205,105,155*Math.cos(pitch),0,0,Math.PI*2);ctx.strokeStyle='#5de0d1';ctx.stroke();ctx.beginPath();ctx.ellipse(310,205,105,40,0,0,Math.PI*2);ctx.stroke();}}
- let f=info[selected];if($('studioFacts'))$('studioFacts').innerHTML='<b>'+f[0]+'</b><span>'+f[1]+'</span><span>فرمول حجم: '+f[2]+'</span>';let vol={cube:'۱٫۰۰۰ واحد³',cuboid:'۱٫۵۵۰ واحد³',prism:'۱٫۴۰۰ واحد³',pyramid:'۱٫۰۶۷ واحد³',cylinder:'۴٫۴۰ واحد³',cone:'۱٫۴۷ واحد³',sphere:'۴٫۱۹ واحد³'};if($('studioVolume'))$('studioVolume').textContent=vol[selected];if($('studioSurface'))$('studioSurface').textContent=selected==='sphere'?'۱۲٫۵۷ واحد²':'قابل مشاهده در مدل';}
- if(shape)shape.addEventListener('change',()=>{selected=shape.value;draw()});if($('studioReset'))$('studioReset').addEventListener('click',()=>{yaw=-.55;pitch=.38;if(shape){selected=shape.value}draw()});canvas.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointermove',e=>{if(!drag)return;let dx=e.clientX-drag[0],dy=e.clientY-drag[1];yaw+=dx*.012;pitch=Math.max(-1.25,Math.min(1.25,pitch+dy*.01));drag=[e.clientX,e.clientY];draw()});['pointerup','pointercancel','lostpointercapture'].forEach(ev=>canvas.addEventListener(ev,()=>drag=null));draw();
- }
- // Make article/canvas content render when a hidden tab becomes visible.
- const originalShow=window.showPage;document.querySelectorAll('.nav button[data-page]').forEach(b=>b.addEventListener('click',()=>{setTimeout(()=>{if(b.dataset.page==='discover'){if(typeof drawFibonacci==='function')drawFibonacci();if(typeof drawSierpinski==='function')drawSierpinski(+$('sierLevel')?.value||5);}if(b.dataset.page==='studio'&&canvas)canvas.dispatchEvent(new Event('resize'));},80)}));
- // News hybrid: curated seed headlines + local editorial publishing + optional RSS headline import.
- const seed=[
- {title:'پژوهش‌های تازه نشان می‌دهند ریاضیات در قلب فناوری‌های نو قرار دارد',summary:'از الگوریتم‌ها تا مدل‌سازی علمی، ابزارهای ریاضی در بسیاری از فناوری‌های روز نقش دارند.',source:'تحریریه MATHEON',date:'منتخب MATHEON',url:'https://www.ams.org/news'},
- {title:'المپیادهای ریاضی؛ فرصتی برای تمرین استدلال و خلاقیت',summary:'مسئله‌های المپیادی بیش از حفظ فرمول، بر ساختن راه‌حل و توضیح منطقی تکیه دارند.',source:'تحریریه MATHEON',date:'منتخب MATHEON',url:'https://www.imo-official.org/'},
- {title:'ریاضیات در طبیعت؛ از الگوهای رشد تا هندسهٔ فراکتالی',summary:'مدل‌های ریاضی به دانشمندان کمک می‌کنند شکل‌ها و الگوهای طبیعی را توصیف و مقایسه کنند.',source:'تحریریه MATHEON',date:'منتخب MATHEON',url:'https://plus.maths.org/'}];
- const readManual=()=>{try{return JSON.parse(localStorage.getItem('matheonNewsManual')||'[]')}catch(e){return []}};let external=[];
- function renderNews(){let all=[...readManual(),...external,...seed],list=$('newsList');if(!list)return;list.innerHTML='';all.forEach((n,i)=>{let a=document.createElement('article');a.className='news-card';let meta=document.createElement('small');meta.textContent=(n.breaking?'● خبر فوری · ':'')+(n.source||'منبع نامشخص')+' · '+(n.date||'');let h=document.createElement('h3');h.textContent=n.title;let p=document.createElement('p');p.textContent=n.summary||'';a.append(meta,h,p);if(n.url){let link=document.createElement('a');link.href=n.url;link.target='_blank';link.rel='noopener';link.textContent='مشاهدهٔ منبع ↗';a.append(link)}list.append(a)});}
- if($('showNewsForm'))$('showNewsForm').onclick=()=>{$('newsForm').hidden=!$('newsForm').hidden};if($('cancelNews'))$('cancelNews').onclick=()=>{$('newsForm').hidden=true};if($('newsForm'))$('newsForm').addEventListener('submit',e=>{e.preventDefault();let items=readManual();items.unshift({title:$('newsTitle').value.trim(),source:$('newsSource').value.trim(),url:$('newsUrl').value.trim(),summary:$('newsSummary').value.trim(),breaking:$('newsBreaking').checked,date:new Date().toLocaleDateString('fa-IR')});localStorage.setItem('matheonNewsManual',JSON.stringify(items.slice(0,50)));$('newsForm').reset();$('newsForm').hidden=true;renderNews();$('newsStatus').textContent='خبر با موفقیت در همین مرورگر ذخیره شد.';});
- if($('refreshNews'))$('refreshNews').onclick=async()=>{let status=$('newsStatus');status.textContent='در حال دریافت خبرهای فارسی…';try{let feed='https://news.google.com/rss/search?q=%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C%D8%A7%D8%AA+OR+%D8%A7%D9%84%D9%85%D9%BE%DB%8C%D8%A7%D8%AF+OR+%DA%A9%D8%B4%D9%81+%D8%B9%D9%84%D9%85%DB%8C&hl=fa&gl=IR&ceid=IR:fa';let api='https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(feed);let res=await fetch(api);if(!res.ok)throw Error('network');let data=await res.json();if(!data.items||!data.items.length)throw Error('empty');external=data.items.filter(x=>/[\u0600-\u06FF]/.test((x.title||'')+' '+(x.description||''))).slice(0,8).map(x=>({title:x.title,summary:(x.description||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').slice(0,280),source:'منبع خبری فارسی',date:x.pubDate?new Date(x.pubDate).toLocaleDateString('fa-IR'):'',url:x.link}));if(!external.length)throw Error('no-persian-items');renderNews();status.textContent='خبرهای فارسی دریافت شدند؛ پیش از بازنشر، متن و اعتبار منبع را بررسی کن.';}catch(err){status.textContent='در حال حاضر خبر فارسی تازه‌ای از خوراک خبری دریافت نشد. خبرهای منتخب و خبرهای دستی همچنان در دسترس‌اند.';}};
- renderNews();
-})();
-
-</script>
-
-<script>
-/* MATHEON v24: robust dynamic polygon, redesigned spatial studio, expanded reading library. */
-(function(){
- 'use strict';
- const $=id=>document.getElementById(id);
- const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[+d]);
- const fmt=n=>fa(Number.isFinite(n)?(Math.round(n*100)/100).toString():'—');
- // Dynamic 2D polygon workshop: explicitly draw on startup and every control change.
- const svg=$('dynPolySvg'), poly=$('dynPolyShape'), diag=$('dynPolyDiags'), labels=$('dynPolyLabels');
- if(svg&&poly&&diag&&labels){
-   const ns='http://www.w3.org/2000/svg';
-   const el=(tag,attrs,parent)=>{const n=document.createElementNS(ns,tag);Object.entries(attrs||{}).forEach(([k,v])=>n.setAttribute(k,v));(parent||svg).appendChild(n);return n};
-   let vertices=[],dragIndex=-1;
-   function renderPoly(){
-     const kind=$('dynShape')?.value||'regular';
-     let n=+$('dynN')?.value||5;
-     if(kind==='triangle')n=3; if(kind==='square')n=4;if(kind==='pentagon')n=5;if(kind==='hexagon')n=6;if(kind==='octagon')n=8;
-     if($('dynN'))$('dynN').disabled=kind!=='regular';
-     const r=+$('dynR')?.value||80, rot=(+$('dynRot')?.value||0)*Math.PI/180;
-     vertices=Array.from({length:n},(_,i)=>{const a=rot-Math.PI/2+2*Math.PI*i/n;return [180+r*Math.cos(a),128+r*Math.sin(a)]});
-     poly.setAttribute('points',vertices.map(p=>p.join(',')).join(' '));
-     diag.innerHTML='';labels.innerHTML='';
-     // Grid
-     const grid=$('dynPolyGrid'); if(grid&&!grid.childElementCount){for(let x=20;x<=340;x+=20)el('line',{x1:x,y1:8,x2:x,y2:248,stroke:'#213653','stroke-width':'.7'},grid);for(let y=8;y<=248;y+=20)el('line',{x1:8,y1:y,x2:352,y2:y,stroke:'#213653','stroke-width':'.7'},grid);}
-     if($('dynDiags')?.checked || $('dynTriang')?.checked){
-       for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){
-         if(j===i+1||(i===0&&j===n-1))continue;
-         if($('dynDiags')?.checked||$('dynTriang')?.checked)el('line',{x1:vertices[i][0],y1:vertices[i][1],x2:vertices[j][0],y2:vertices[j][1],stroke:$('dynTriang')?.checked?'#25d6c5':'#ffc96b','stroke-width':$('dynTriang')?.checked?'2':'1.4','stroke-dasharray':$('dynTriang')?.checked?'none':'5 4',opacity:'.9'},diag);
-       }
-     }
-     vertices.forEach((p,i)=>{el('circle',{cx:p[0],cy:p[1],r:5.5,fill:'#ffc96b',stroke:'#fff','stroke-width':1.4,'data-v':i},labels);el('text',{x:p[0]+(p[0]<180?-14:8),y:p[1]-8,fill:'#d9e8ff','font-size':10,'text-anchor':p[0]<180?'end':'start'},labels).textContent=String.fromCharCode(65+i)});
-     const side=2*r*Math.sin(Math.PI/n),per=n*side,area=n*r*r*Math.sin(2*Math.PI/n)/2,angle=(n-2)*180/n,diags=n*(n-3)/2;
-     [['dynNVal',n],['dynRVal',r],['dynRotVal',fa(+$('dynRot')?.value||0)+'°'],['dynSides',n],['dynAngle',fmt(angle)+'°'],['dynSum',fmt((n-2)*180)+'°'],['dynDiagCount',diags],['dynPerim',fmt(per)],['dynArea',fmt(area)]].forEach(([id,v])=>{if($(id))$(id).textContent=typeof v==='number'?fa(v):v});
-     if($('dynPolyReason'))$('dynPolyReason').textContent=`این چندضلعی ${fa(n)} ضلع دارد؛ با رسم قطرهای یک رأس، به ${fa(n-2)} مثلث تقسیم می‌شود. مجموع زاویه‌های داخلی برابر ${fa((n-2)*180)} درجه است.`;
-   }
-   ['dynShape','dynN','dynR','dynRot','dynDiags','dynTriang'].forEach(id=>$(id)?.addEventListener('input',renderPoly));
-   labels.addEventListener('pointerdown',e=>{const h=e.target.closest('[data-v]');if(!h)return;dragIndex=+h.dataset.v;labels.setPointerCapture(e.pointerId);e.preventDefault()});
-   labels.addEventListener('pointermove',e=>{if(dragIndex<0)return;const b=svg.getBoundingClientRect(),x=(e.clientX-b.left)*360/b.width,y=(e.clientY-b.top)*260/b.height;vertices[dragIndex]=[Math.max(20,Math.min(340,x)),Math.max(15,Math.min(245,y))];poly.setAttribute('points',vertices.map(p=>p.join(',')).join(' '));const h=labels.querySelector(`[data-v="${dragIndex}"]`);if(h){h.setAttribute('cx',vertices[dragIndex][0]);h.setAttribute('cy',vertices[dragIndex][1])}});
-   ['pointerup','pointercancel','lostpointercapture'].forEach(ev=>labels.addEventListener(ev,()=>{dragIndex=-1}));
-   renderPoly();
- }
- // Rebuild spatial canvas and remove the older fragile drawing listeners.
- const old=$('solidStudio');
- if(old){
-   const canvas=old.cloneNode(false);old.replaceWith(canvas);
-   canvas.width=760;canvas.height=520;canvas.style.width='100%';canvas.style.height='auto';canvas.style.aspectRatio='760 / 520';
-   const ctx=canvas.getContext('2d');let yaw=-.62,pitch=.38,drag=null,kind=$('studioShape')?.value||'cube';
-   const meshes={
-    cube:{name:'مکعب',v:[[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]],f:[[0,1,2,3],[4,7,6,5],[0,4,5,1],[1,5,6,2],[2,6,7,3],[3,7,4,0]]},
-    cuboid:{name:'مکعب‌مستطیل',v:[[-1.35,-.8,-.72],[1.35,-.8,-.72],[1.35,.8,-.72],[-1.35,.8,-.72],[-1.35,-.8,.72],[1.35,-.8,.72],[1.35,.8,.72],[-1.35,.8,.72]],f:[[0,1,2,3],[4,7,6,5],[0,4,5,1],[1,5,6,2],[2,6,7,3],[3,7,4,0]]},
-    prism:{name:'منشور مثلثی',v:[[-1,-.9,-.72],[1,-.9,-.72],[0,1,-.72],[-1,-.9,.72],[1,-.9,.72],[0,1,.72]],f:[[0,2,1],[3,4,5],[0,1,4,3],[1,2,5,4],[2,0,3,5]]},
-    pyramid:{name:'هرم قاعده‌مربع',v:[[-1,-.9,-1],[1,-.9,-1],[1,-.9,1],[-1,-.9,1],[0,1.15,0]],f:[[0,3,2,1],[0,1,4],[1,2,4],[2,3,4],[3,0,4]]}
-   };
-   function mesh(k){
-     if(meshes[k])return meshes[k];
-     const v=[],f=[],N=48;
-     if(k==='sphere'){for(let j=0;j<=18;j++){const p=Math.PI*j/18;for(let i=0;i<N;i++){const t=2*Math.PI*i/N;v.push([Math.sin(p)*Math.cos(t),Math.cos(p),Math.sin(p)*Math.sin(t)])}}for(let j=0;j<18;j++)for(let i=0;i<N;i++){const a=j*N+i,b=j*N+(i+1)%N,c=(j+1)*N+(i+1)%N,d=(j+1)*N+i;f.push([a,b,c,d])}}
-     else if(k==='cylinder'||k==='cone'){for(let i=0;i<N;i++){const t=2*Math.PI*i/N;v.push([Math.cos(t),-1,Math.sin(t)])}if(k==='cylinder'){for(let i=0;i<N;i++){const t=2*Math.PI*i/N;v.push([Math.cos(t),1,Math.sin(t)])}f.push([...Array(N).keys()].reverse(),[...Array(N).keys()].map(i=>i+N));for(let i=0;i<N;i++)f.push([i,(i+1)%N,(i+1)%N+N,i+N])}else{v.push([0,1,0]);f.push([...Array(N).keys()].reverse());for(let i=0;i<N;i++)f.push([i,(i+1)%N,N])}}
-     return {name:k==='sphere'?'کره':k==='cylinder'?'استوانه':'مخروط',v,f};
-   }
-   function transform(p){let [x,y,z]=p,c=Math.cos(yaw),s=Math.sin(yaw),X=x*c-z*s,Z=x*s+z*c,cp=Math.cos(pitch),sp=Math.sin(pitch);return [X,y*cp-Z*sp,y*sp+Z*cp]}
-   function project(p){const q=transform(p),scale=178/(q[2]+4.2);return [380+q[0]*scale,250-q[1]*scale,q[2]]}
-   function draw(){
-     const W=canvas.width,H=canvas.height;ctx.clearRect(0,0,W,H);
-     const bg=ctx.createLinearGradient(0,0,W,H);bg.addColorStop(0,'#142d4d');bg.addColorStop(.55,'#0b1b31');bg.addColorStop(1,'#07111f');ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
-     ctx.strokeStyle='rgba(132,177,226,.10)';ctx.lineWidth=1;for(let x=30;x<W;x+=38){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke()}for(let y=24;y<H;y+=38){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}
-     const m=mesh(kind),pts=m.v.map(transform),faces=m.f.map(f=>({f,z:f.reduce((a,i)=>a+pts[i][2],0)/f.length})).sort((a,b)=>a.z-b.z);
-     faces.forEach((o,idx)=>{const q=o.f.map(i=>project(m.v[i]));ctx.beginPath();q.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));ctx.closePath();const light=35+(idx%5)*5;ctx.fillStyle=`hsla(${kind==='sphere'?178:211},72%,${light}%,.78)`;ctx.fill();ctx.strokeStyle='rgba(190,222,255,.82)';ctx.lineWidth=1.5;ctx.stroke()});
-     // Fine latitude/longitude curves make curved solids visually legible.
-     if(kind==='sphere'){for(let j=1;j<6;j++){const lat=-Math.PI/2+j*Math.PI/6;ctx.beginPath();for(let i=0;i<=100;i++){const t=i*Math.PI*2/100,p=project([Math.cos(lat)*Math.cos(t),Math.sin(lat),Math.cos(lat)*Math.sin(t)]);i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1])}ctx.strokeStyle='rgba(105,235,222,.62)';ctx.lineWidth=1.2;ctx.stroke()}}
-     if(kind==='cylinder'||kind==='cone'){for(let i=0;i<12;i++){const t=i*Math.PI/6;const a=kind==='cone'?[0,1,0]:[Math.cos(t),1,Math.sin(t)],b=[Math.cos(t),-1,Math.sin(t)],p=project(a),q=project(b);ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.lineTo(q[0],q[1]);ctx.strokeStyle='rgba(185,220,255,.58)';ctx.stroke()}}
-     ctx.fillStyle='#e7f2ff';ctx.font='bold 19px Tahoma';ctx.textAlign='center';ctx.fillText(m.name,W/2,H-28);
-     const details={cube:['۶ وجه مربع · ۱۲ یال · ۸ رأس','V = a³'],cuboid:['۶ وجه مستطیلی · ۱۲ یال · ۸ رأس','V = طول × عرض × ارتفاع'],prism:['۲ قاعده مثلثی · ۳ وجه جانبی','V = مساحت قاعده × ارتفاع'],pyramid:['۱ قاعده مربع · ۴ وجه مثلثی','V = ⅓ × مساحت قاعده × ارتفاع'],cylinder:['۲ قاعده دایره‌ای · ۱ سطح جانبی خمیده','V = πr²h'],cone:['۱ قاعده دایره‌ای · ۱ رأس','V = ⅓πr²h'],sphere:['۱ سطح خمیده · بدون یال و رأس','V = ⁴⁄₃πr³']}[kind];
-     if($('studioFacts'))$('studioFacts').innerHTML=`<b>${m.name}</b><span>${details[0]}</span><span>فرمول حجم: ${details[1]}</span><span>مدل سه‌بعدی با چرخش آزاد</span>`;
-     const vol={cube:'۸',cuboid:'۶٫۲',prism:'۱٫۸',pyramid:'۲٫۸',cylinder:'۶٫۲۸',cone:'۲٫۰۹',sphere:'۴٫۱۹'};
-     const area={cube:'۲۴',cuboid:'۱۱٫۶',prism:'۹٫۲',pyramid:'حدود ۱۳٫۷',cylinder:'۱۲٫۵۷',cone:'حدود ۸٫۷',sphere:'۱۲٫۵۷'};
-     if($('studioVolume'))$('studioVolume').textContent=vol[kind]+' واحد³';if($('studioSurface'))$('studioSurface').textContent=area[kind]+' واحد²';
-   }
-   canvas.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)});
-   canvas.addEventListener('pointermove',e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.009;pitch=Math.max(-1.35,Math.min(1.35,pitch+(e.clientY-drag[1])*.009));drag=[e.clientX,e.clientY];draw()});
-   ['pointerup','pointercancel','lostpointercapture'].forEach(ev=>canvas.addEventListener(ev,()=>drag=null));
-   $('studioShape')?.addEventListener('change',e=>{kind=e.target.value;draw()});
-   $('studioReset')?.addEventListener('click',()=>{yaw=-.62;pitch=.38;draw()});
-   const observer=new IntersectionObserver(entries=>{if(entries.some(x=>x.isIntersecting))draw()});observer.observe(canvas);
-   document.querySelectorAll('.nav button[data-page]').forEach(b=>b.addEventListener('click',()=>setTimeout(draw,120)));
-   draw();
- }
- // Longer, structured Persian articles, calibrated for curious grade-8 students.
- const articles={
- zero:['چرا عدد صفر این‌قدر مهم است؟',[
- 'در نگاه اول، صفر یعنی «هیچ»؛ اما در ریاضیات صفر فقط یک نشانه برای نبودن مقدار نیست. صفر یکی از ابزارهایی است که به کمک آن می‌توانیم عددهای بزرگ را درست بنویسیم، جایگاه رقم‌ها را مشخص کنیم و بسیاری از محاسبات را ساده‌تر انجام دهیم. تفاوت ۲۵ و ۲۰۵ دقیقاً به حضور صفر در جایگاه دهگان مربوط است. اگر صفر را حذف کنیم، ارزش مکانی رقم‌ها عوض می‌شود و عدد دیگری به دست می‌آید.',
- 'صفر روی محور اعداد نیز نقش ویژه‌ای دارد: نقطهٔ مرجع ماست. عددهای مثبت در یک سوی آن و عددهای منفی در سوی دیگر قرار می‌گیرند. فاصلهٔ هر عدد تا صفر با قدرمطلق آن نشان داده می‌شود. برای مثال، فاصلهٔ ۵− و ۵ از صفر یکسان است، هرچند جهت آن‌ها متفاوت است. این نگاه در دما، ارتفاع نسبت به سطح دریا و حساب بانکی کاربرد دارد.',
- 'در عمل‌های حسابی هم صفر ویژگی‌های مهمی دارد. افزودن صفر عدد را تغییر نمی‌دهد؛ به همین دلیل می‌گوییم صفر عضو خنثی جمع است. اما ضرب هر عدد در صفر، صفر می‌شود. تقسیم بر صفر تعریف نشده است، زیرا هیچ عددی وجود ندارد که اگر در صفر ضرب شود، عددی غیرصفر به دست آید. این تفاوت‌ها در جبر اهمیت زیادی دارند.',
- 'در مختصات، نقطهٔ (۰،۰) مبدأ دستگاه است و محل تقاطع دو محور را نشان می‌دهد. در رایانه نیز صفر و یک دو نماد پایه برای نمایش داده‌ها هستند. بنابراین صفر پلی میان حساب روزمره، هندسه، جبر و فناوری است.',
- 'فعالیت فکری: عدد ۳۰۵۰ را در نظر بگیر. اگر صفرهای آن را حذف کنیم یا جایشان را تغییر دهیم، چه اتفاقی برای ارزش مکانی رقم‌ها می‌افتد؟ سپس سه عدد بساز که رقم‌های ۳ و ۵ و ۰ را داشته باشند، اما ارزش آن‌ها متفاوت باشد.'
- ]],
- nature:['الگوهای مارپیچی در طبیعت؛ از فیبوناچی تا مشاهدهٔ دقیق',[
- 'در طبیعت بارها با الگوهای تکرارشونده روبه‌رو می‌شویم: آرایش برگ‌ها روی ساقه، تعداد گلبرگ‌های بعضی گل‌ها، شکل دانه‌های آفتابگردان و حتی الگوهای شاخه‌زایی. ریاضیات به ما کمک می‌کند این نظم‌ها را اندازه‌گیری و توصیف کنیم. یکی از دنباله‌های مشهور در این زمینه، دنبالهٔ فیبوناچی است: هر جمله از جمع دو جملهٔ پیش از خود ساخته می‌شود؛ ۱، ۱، ۲، ۳، ۵، ۸، ۱۳ و به همین ترتیب.',
- 'در بعضی گیاهان، تعداد مارپیچ‌های قابل مشاهده در دو جهت مخالف با جمله‌های نزدیک دنبالهٔ فیبوناچی برابر می‌شود. این آرایش می‌تواند به توزیع مناسب دانه‌ها و برگ‌ها در فضا کمک کند. وقتی برگ‌ها با زاویه‌های مشخصی رشد می‌کنند، احتمال اینکه برگ تازه دقیقاً پشت برگ قبلی قرار بگیرد کمتر می‌شود و نور و فضا بهتر تقسیم می‌شوند.',
- 'با این حال باید مراقب یک اشتباه رایج باشیم: هر مارپیچی در طبیعت «مارپیچ فیبوناچی» نیست و هر گل یا صدفی دقیقاً از نسبت طلایی پیروی نمی‌کند. ریاضیات علمی برای بررسی ادعاها به اندازه‌گیری و شواهد نیاز دارد. شباهت ظاهری به‌تنهایی اثبات یک قانون نیست.',
- 'برای ساخت یک مدل ساده، دنبالهٔ ۱، ۱، ۲، ۳، ۵، ۸ را بنویس و نسبت هر جمله به جملهٔ پیشین را حساب کن. از جایی به بعد این نسبت به عددی نزدیک می‌شود که حدود ۱٫۶۱۸ است. این عدد را نسبت طلایی می‌نامند. نزدیک شدن نسبت‌ها جالب است، اما برای توضیح هر پدیدهٔ طبیعی باید سازوکار زیستی آن نیز بررسی شود.',
- 'پروژهٔ کوچک: یک گل آفتابگردان یا تصویر واضحی از آن انتخاب کن. مارپیچ‌های دانه‌ها را در دو جهت بشمار و نتیجه را ثبت کن. اگر شمارش دقیق دشوار بود، توضیح بده چه چیزی اندازه‌گیری را سخت کرده است. در ریاضی، بیان محدودیت مشاهده بخشی از کار علمی است.'
- ]],
- hotel:['هتل بی‌نهایت هیلبرت؛ وقتی بی‌نهایت با شهود ما فرق دارد',[
- 'فرض کن هتلی وجود دارد که اتاق‌های آن با عددهای ۱، ۲، ۳ و همین‌طور تا بی‌نهایت شماره‌گذاری شده‌اند. روزی می‌رسد که تمام اتاق‌ها پر هستند. از دید یک هتل معمولی، دیگر جایی برای مسافر تازه وجود ندارد؛ اما در داستان مشهور ریاضی‌دانان، مدیر هتل راه‌حلی عجیب پیدا می‌کند.',
- 'اگر فقط یک مسافر تازه برسد، مدیر از مهمان اتاق ۱ می‌خواهد به اتاق ۲ برود، مهمان اتاق ۲ به اتاق ۳ و به طور کلی مهمان اتاق n به اتاق n+1 منتقل شود. در این صورت اتاق ۱ خالی می‌شود، بی‌آنکه کسی بیرون بماند. این جابه‌جایی نشان می‌دهد مجموعهٔ عددهای طبیعی با مجموعه‌ای که یک عضو به آن اضافه شده، از نظر تعداد اعضا تناظر یک‌به‌یک دارد.',
- 'حالا تصور کن اتوبوسی با بی‌نهایت مسافر برسد. مدیر می‌تواند مهمان اتاق n را به اتاق ۲n منتقل کند. همهٔ اتاق‌های شمارهٔ فرد خالی می‌شوند و می‌توان مسافران اتوبوس را در آن‌ها جای داد. ایدهٔ اصلی، ساختن یک قاعدهٔ دقیق برای جابه‌جایی است؛ نه اینکه واقعاً هتلی با بی‌نهایت اتاق بسازیم.',
- 'این مثال دربارهٔ بی‌نهایت شمارا است؛ یعنی مجموعه‌ای که اعضای آن را می‌توان با عددهای طبیعی شماره‌گذاری کرد. نتیجهٔ آن با تجربهٔ روزمرهٔ ما فرق دارد، چون در زندگی معمولی هر مجموعهٔ کامل و محدود با افزودن یک عضو بزرگ‌تر می‌شود. اما در مجموعه‌های بی‌نهایت، ممکن است بتوان اعضا را دوباره جفت‌وجور کرد و همچنان تناظر برقرار بماند.',
- 'پرسش: اگر مهمان اتاق n به اتاق ۳n منتقل شود، کدام اتاق‌ها آزاد می‌شوند؟ پاسخ را با چند عدد اول بررسی کن و سپس قاعده را توضیح بده. هدف این معما محاسبهٔ سخت نیست؛ هدف دیدن تفاوت بی‌نهایت با عددهای معمولی است.'
- ]],
- achilles:['آشیل و لاک‌پشت؛ آیا بی‌نهایت مرحله همیشه زمان بی‌نهایت می‌خواهد؟',[
- 'در داستان زنون، دونده‌ای سریع به نام آشیل با لاک‌پشتی مسابقه می‌دهد. لاک‌پشت کمی جلوتر شروع می‌کند. زنون می‌گوید آشیل ابتدا باید به نقطه‌ای برسد که لاک‌پشت از آن گذشته است؛ اما وقتی آشیل به آن نقطه می‌رسد، لاک‌پشت کمی جلوتر رفته است. سپس آشیل باید به نقطهٔ تازه برسد و این استدلال ظاهراً تا بی‌نهایت ادامه پیدا می‌کند.',
- 'اشتباه در این است که تصور کنیم وجود بی‌نهایت مرحله الزاماً به معنی زمان بی‌نهایت است. ممکن است مدت هر مرحله کوچک‌تر و کوچک‌تر شود. برای نمونه، مجموع ۱/۲ + ۱/۴ + ۱/۸ + ۱/۱۶ و همین‌طور ادامه، به ۱ نزدیک می‌شود؛ هرچند تعداد جمله‌ها بی‌نهایت است.',
- 'می‌توان این موضوع را با یک نوار یک‌متری تصور کرد. ابتدا نصف نوار را رنگ کن، سپس نصف قسمت باقی‌مانده را، بعد نصف باقیماندهٔ بعدی را. هر بار بخشی تازه رنگ می‌شود، اما طول قسمت رنگ‌نشده کوچک‌تر می‌شود. مجموع قسمت‌های رنگ‌شده به یک متر نزدیک می‌شود.',
- 'در ریاضیات پیشرفته، این موضوع با مفهوم حد و دنباله‌های همگرا بررسی می‌شود. در سطح هشتم کافی است ایدهٔ اصلی را درک کنیم: بی‌نهایت بودن تعداد گام‌ها و بی‌نهایت بودن مجموع آن‌ها دو ادعای متفاوت‌اند. برای پاسخ دقیق به مسئلهٔ حرکت، باید سرعت‌ها و فاصله‌ها را نیز در نظر گرفت.',
- 'تمرین: مجموع ۱/۲ + ۱/۴ + ۱/۸ + ۱/۱۶ را حساب کن. چه کسری از واحد هنوز باقی مانده است؟ اگر یک جملهٔ دیگر اضافه کنیم چه تغییری رخ می‌دهد؟'
- ]],
- geometry:['از اندازه‌گیری زمین تا هندسهٔ اقلیدسی؛ چرا اثبات مهم است؟',[
- 'هندسه از نیازهای عملی انسان رشد کرد. کشاورزان باید زمین‌ها را اندازه می‌گرفتند، سازندگان به زاویه و طول نیاز داشتند و دریانوردان برای تعیین مسیر از مشاهدهٔ ستارگان کمک می‌گرفتند. اما هندسه به اندازه‌گیری محدود نماند؛ به‌تدریج به دانشی تبدیل شد که دربارهٔ شکل‌ها و رابطه‌های میان آن‌ها استدلال می‌کند.',
- 'یکی از نام‌های مهم تاریخ هندسه، اقلیدس است. او در کتاب اصول، تعریف‌ها، اصل‌ها و قضیه‌ها را به شکلی منظم کنار هم قرار داد. اهمیت این روش در آن بود که نتیجه‌ها فقط به دلیل درست به نظر رسیدن یک شکل پذیرفته نمی‌شدند؛ باید از فرض‌های مشخص و استدلال منطقی به دست می‌آمدند.',
- 'فرض کن روی کاغذ یک مثلث رسم کرده‌ای و با نقاله زاویه‌های آن را اندازه گرفته‌ای. ممکن است مجموع زاویه‌ها نزدیک ۱۸۰ درجه شود، اما اندازه‌گیری همیشه خطا دارد. اثبات هندسی نشان می‌دهد چرا مجموع زاویه‌های هر مثلث در هندسهٔ اقلیدسی دقیقاً ۱۸۰ درجه است؛ نه فقط برای مثلثی که تو رسم کرده‌ای.',
- 'در هندسه، شکل رسم‌شده یک راهنماست، نه جایگزین استدلال. اگر شکلی کج یا نامنظم باشد، ویژگی‌های اصلی آن عوض نمی‌شود. به همین دلیل ریاضی‌دانان از تعریف‌هایی مانند ضلع، رأس، موازی و عمود استفاده می‌کنند و سپس رابطه‌ها را مرحله‌به‌مرحله نتیجه می‌گیرند.',
- 'چالش: یک مثلث دلخواه رسم کن و از یکی از رأس‌ها خطی موازی ضلع مقابل بکش. با استفاده از زاویه‌های متناوب داخلی توضیح بده چرا مجموع زاویه‌های داخلی مثلث ۱۸۰ درجه است.'
- ]],
- crypto:['ریاضی پشت رمزهای دیجیتال؛ از عددهای اول تا امنیت اطلاعات',[
- 'هر بار که وارد یک وب‌سایت می‌شوی یا پیامی را در یک سرویس امن می‌فرستی، اطلاعات باید طوری منتقل شوند که افراد غیرمجاز نتوانند به‌سادگی آن را بخوانند. رمزنگاری دانشی است که روش‌های تبدیل پیام به شکلی قابل بازیابی برای گیرندهٔ مجاز را بررسی می‌کند. ریاضیات در طراحی و تحلیل این روش‌ها نقش اساسی دارد.',
- 'یکی از ایده‌های مهم، استفاده از عملیات پیمانه‌ای است. ساعت نمونهٔ آشنایی از حساب پیمانه‌ای است: پس از ۱۲ دوباره به ۱ برمی‌گردیم. بنابراین ۱۰ ساعت بعد از ۵، روی ساعت ۳ خواهد بود. این نوع حساب در الگوریتم‌های رمزنگاری کاربرد دارد، چون باقیماندهٔ تقسیم را به شکل منظم بررسی می‌کند.',
- 'اعداد اول نیز در تاریخ رمزنگاری نقش مهمی داشته‌اند. عدد اول فقط دو شمارندهٔ مثبت دارد: ۱ و خودش. ضرب دو عدد اول بزرگ آسان است، اما تجزیهٔ حاصل‌ضرب بسیار بزرگ به عامل‌های اول می‌تواند دشوار باشد. برخی سامانه‌های رمزنگاری قدیمی‌تر بر همین تفاوت محاسباتی تکیه می‌کردند.',
- 'البته امنیت واقعی فقط به بزرگ بودن عددها وابسته نیست. روش‌های امروزی باید در برابر انواع حمله‌ها بررسی شوند و متخصصان آن‌ها را با دقت تحلیل کنند. این مقاله صرفاً ایدهٔ ریاضی را معرفی می‌کند، نه راهنمای ساخت سامانهٔ امنیتی.',
- 'فعالیت: ساعت ۱۲ ساعته را در نظر بگیر. اگر عقربهٔ ساعت‌شمار روی ۹ باشد، ۸ ساعت بعد کجا قرار می‌گیرد؟ پاسخ را با جمع و سپس باقیماندهٔ تقسیم بر ۱۲ توضیح بده.'
- ]],
- symmetry:['تقارن؛ زبان پنهان نظم در طبیعت، هنر و معماری',[
- 'تقارن یعنی یک شکل پس از انجام تبدیلی مشخص، از نظر ظاهر در همان وضعیت قابل تشخیص باقی بماند. برای نمونه، اگر شکل را نسبت به یک خط بازتاب دهیم و تصویر حاصل دقیقاً روی شکل اولیه قرار گیرد، آن خط محور تقارن است. مربع چهار محور تقارن دارد، اما یک مثلث مختلف‌الاضلاع محور تقارن ندارد.',
- 'تقارن فقط بازتاب نیست. دوران نیز می‌تواند تقارن بسازد. اگر یک شکل را حول مرکز خود بچرخانیم و پس از یک زاویهٔ مشخص دوباره با حالت اولیه منطبق شود، آن دوران نوعی تقارن دورانی است. یک مربع با چرخش‌های ۹۰، ۱۸۰ و ۲۷۰ درجه روی خودش منطبق می‌شود.',
- 'در طبیعت، تقارن در بدن بسیاری از جانوران، گل‌ها و بلورها دیده می‌شود. در معماری و هنر نیز از آن برای ایجاد تعادل بصری و ساخت الگوهای تکراری استفاده می‌کنند. با این حال، تقارن همیشه کامل نیست؛ گاهی تفاوت‌های کوچک ناشی از رشد، مواد یا طراحی باعث می‌شوند شکل فقط تقریباً متقارن باشد.',
- 'برای تشخیص تقارن، بهتر است به جای حدس زدن، شکل را روی کاغذ شفاف رسم کنیم و آن را حول خط یا نقطه‌ای تا بزنیم. اگر دو بخش دقیقاً روی هم قرار بگیرند، شاهد خوبی برای تقارن داریم. در هندسهٔ پویا نیز می‌توان نقاط را جابه‌جا کرد و بررسی کرد چه زمانی تقارن حفظ می‌شود.',
- 'تمرین: برای حروف فارسی یا لاتین، چند نمونه پیدا کن که نسبت به یک محور تقارن داشته باشند. سپس توضیح بده چرا شکل ظاهری حرف به نوع قلم وابسته است و ممکن است نتیجه تغییر کند.'
- ]],
- fractals:['فراکتال‌ها؛ هندسه‌ای با جزئیات در مقیاس‌های گوناگون',[
- 'در هندسهٔ معمولی با شکل‌هایی مانند مثلث، مربع و دایره سروکار داریم. اما بعضی شکل‌ها آن‌قدر پیچیده‌اند که با یک خط یا منحنی ساده توصیف نمی‌شوند. فراکتال‌ها ساختارهایی هستند که در آن‌ها الگوهای مشابه در مقیاس‌های کوچک‌تر تکرار می‌شوند. این ویژگی را خودمانندی می‌نامند.',
- 'مثلث سیرپینسکی نمونه‌ای آموزشی است. یک مثلث متساوی‌الاضلاع رسم کن، وسط هر ضلع را به هم وصل کن و مثلث کوچک میانی را حذف کن. حالا سه مثلث باقی‌مانده داری. همین دستور را روی هرکدام تکرار کن. با هر مرحله، شکل جزئیات بیشتری پیدا می‌کند، اما قانون ساخت آن همچنان ساده است.',
- 'فراکتال‌ها در مدل‌سازی برخی ساختارهای طبیعی مانند شاخه‌های درخت، شکل ابرها و الگوهای ساحلی الهام‌بخش بوده‌اند. البته طبیعت دقیقاً یک فراکتال ریاضی نیست؛ مدل‌ها تقریبی‌اند و در مقیاس‌های بسیار کوچک یا بزرگ رفتار متفاوتی پیدا می‌کنند.',
- 'یکی از نکته‌های جالب فراکتال‌ها این است که بزرگ‌نمایی می‌تواند الگوهای تازه‌ای آشکار کند. در برخی ساختارهای ریاضی، با بزرگ‌نمایی بخش کوچکی از شکل، طرحی شبیه کل شکل دیده می‌شود. این ویژگی در تصاویر رایانه‌ای و فشرده‌سازی برخی داده‌ها نیز الهام‌بخش بوده است.',
- 'فعالیت: در ابزار مثلث سیرپینسکی MATHEON تعداد مرحله‌ها را از صفر تا پنج تغییر بده. در هر مرحله تعداد مثلث‌های کوچک باقی‌مانده را بشمار. چه الگویی برای تعداد آن‌ها پیدا می‌کنی؟'
- ]],
- algorithms:['الگوریتم‌ها؛ دستورالعمل‌های دقیق برای حل مسئله',[
- 'الگوریتم مجموعه‌ای از دستورهای روشن و مرتب است که برای حل یک مسئله اجرا می‌شوند. وقتی برای تقسیم طولانی، مرتب کردن کتاب‌ها یا پیدا کردن نامی در فهرست مراحلی مشخص انجام می‌دهیم، در واقع از الگوریتم استفاده می‌کنیم. رایانه‌ها نیز برای انجام کارها به دستورهای دقیق نیاز دارند.',
- 'یک الگوریتم خوب باید ورودی و خروجی مشخص داشته باشد، مراحلش مبهم نباشند و پس از تعداد محدودی گام پایان یابد. برای مثال، الگوریتم تشخیص زوج بودن یک عدد چنین است: عدد را بر ۲ تقسیم کن؛ اگر باقیمانده صفر بود، عدد زوج است و در غیر این صورت فرد است.',
- 'گاهی برای یک مسئله چند الگوریتم وجود دارد. همه ممکن است پاسخ درست بدهند، اما تعداد گام‌ها و زمان اجرای آن‌ها متفاوت است. به همین دلیل دانشمندان رایانه علاوه بر درستی، کارایی را نیز بررسی می‌کنند. در مسائل کوچک تفاوت چندانی دیده نمی‌شود، اما برای داده‌های بسیار بزرگ، انتخاب روش مناسب اهمیت زیادی دارد.',
- 'ریاضی به ما کمک می‌کند الگوریتم‌ها را تحلیل کنیم. شمارش حالت‌ها، الگوهای عددی، منطق و جبر ابزارهایی برای توضیح رفتار یک روش هستند. حتی بازی‌های فکری نیز می‌توانند نمونه‌ای از طراحی الگوریتم باشند؛ زیرا باید حرکت‌های ممکن را بررسی و راهبردی انتخاب کرد.',
- 'چالش: الگوریتمی بنویس که از میان سه عدد، بزرگ‌ترین را پیدا کند. سپس آن را با چند مجموعهٔ عددی آزمایش کن؛ از جمله حالتی که دو عدد برابرند یا هر سه عدد منفی‌اند.'
- ]],
- games:['ریاضیات در بازی‌ها؛ احتمال، راهبرد و شمارش حالت‌ها',[
- 'بازی‌های فکری فقط سرگرمی نیستند؛ بسیاری از آن‌ها مسئله‌های ریاضی پنهان دارند. در یک بازی تاسی، احتمال رخدادها مهم است. در بازی‌های صفحه‌ای، شمارش حرکت‌های ممکن و بررسی موقعیت‌ها به انتخاب راهبرد کمک می‌کند. در بازی‌های کارتی نیز ترکیب‌ها و احتمال نقش دارند.',
- 'فرض کن یک تاس سالم شش‌وجهی می‌اندازی. احتمال آمدن عدد ۶ برابر یک‌ششم است، چون از شش نتیجهٔ هم‌شانس فقط یکی مطلوب است. اما اگر تاس را فقط سه بار بیندازی، ممکن است هیچ ۶ی نیاید یا حتی چند بار پشت سر هم ۶ بیاید. احتمال نظری، نتیجهٔ یک آزمایش کوتاه را تضمین نمی‌کند.',
- 'در بازی‌های راهبردی، گاهی بهتر است چند حرکت جلوتر را بررسی کنیم. می‌توانیم حالت‌های ممکن را به صورت درختی رسم کنیم: هر شاخه یک انتخاب را نشان می‌دهد و هر نقطه یک وضعیت تازه است. با حذف حرکت‌هایی که به نتیجهٔ نامطلوب می‌رسند، گزینه‌های مناسب‌تر پیدا می‌شوند.',
- 'برای مقایسهٔ دو راهبرد، فقط یک بار بازی کردن کافی نیست. باید آزمایش را بارها تکرار کنیم یا از شمارش دقیق حالت‌ها کمک بگیریم. این همان پیوند میان احتمال تجربی و احتمال نظری است.',
- 'پروژه: یک بازی ساده با سکه طراحی کن که در آن بازیکنان بر اساس شیر یا خط امتیاز بگیرند. پیش از اجرا احتمال برد هر نفر را حدس بزن، سپس ۳۰ دور بازی و نتیجه را با پیش‌بینی مقایسه کن.'
- ]],
- graphs:['گراف‌ها؛ ریاضیِ ارتباط‌ها و مسیرها',[
- 'گراف در ریاضیات از مجموعه‌ای از رأس‌ها و یال‌ها ساخته می‌شود. رأس‌ها می‌توانند افراد، شهرها یا ایستگاه‌ها باشند و یال‌ها ارتباط میان آن‌ها را نشان دهند. این مدل ساده، راهی قدرتمند برای بررسی شبکه‌ها فراهم می‌کند.',
- 'برای نمونه، نقشهٔ چند شهر را در نظر بگیر. هر شهر یک رأس است و جادهٔ میان دو شهر یک یال. اگر طول جاده‌ها را کنار یال‌ها بنویسیم، می‌توانیم دربارهٔ کوتاه‌ترین مسیر پرسش کنیم. همین ایده در مسیریاب‌ها و شبکه‌های حمل‌ونقل کاربرد دارد.',
- 'گراف‌ها جهت‌دار یا بدون‌جهت‌اند. در گراف بدون‌جهت، ارتباط دو رأس دوطرفه است؛ مانند جاده‌ای که در هر دو جهت می‌توان از آن عبور کرد. در گراف جهت‌دار، یال پیکان دارد؛ مانند دنبال کردن یک حساب در شبکهٔ اجتماعی که لزوماً دوطرفه نیست.',
- 'درجهٔ یک رأس تعداد یال‌هایی است که به آن وصل شده‌اند. اگر در یک شبکهٔ دوستی، یک فرد ارتباط‌های زیادی داشته باشد، درجهٔ رأس او بزرگ‌تر است. این مفهوم ساده می‌تواند برای شناخت ساختار شبکه‌ها مفید باشد.',
- 'فعالیت: پنج نقطه روی کاغذ بکش و آن‌ها را با خط‌هایی به هم وصل کن تا هر نقطه دست‌کم به دو نقطهٔ دیگر متصل باشد. سپس تعداد رأس‌ها، یال‌ها و درجهٔ هر رأس را مشخص کن.'
- ]],
- music:['ریاضیات و موسیقی؛ نسبت‌ها، ریتم و الگو',[
- 'موسیقی و ریاضی در نگاه اول دو حوزهٔ متفاوت به نظر می‌رسند، اما هر دو با الگو و نسبت سروکار دارند. ریتم موسیقی از تقسیم زمان به بخش‌های منظم ساخته می‌شود. میزان‌های ۲/۴، ۳/۴ و ۴/۴ نمونه‌هایی از تقسیم زمان به واحدهای تکرارشونده‌اند.',
- 'در صدا نیز نسبت‌ها اهمیت دارند. وقتی بسامد یک نت دو برابر نت دیگر باشد، گوش انسان معمولاً رابطه‌ای بسیار هماهنگ میان آن‌ها تشخیص می‌دهد. در سازهای زهی، کوتاه‌تر شدن طول مؤثر سیم می‌تواند بسامد صدا را افزایش دهد. این رابطه را می‌توان با اندازه‌گیری و مدل‌سازی بررسی کرد.',
- 'الگوهای تکراری در آهنگ‌ها شبیه دنباله‌ها و توالی‌ها در ریاضی‌اند. یک ریتم ممکن است با الگوی کوتاه و بلند تکرار شود؛ درست مانند الگویی که در یک رشتهٔ عددی دیده می‌شود. آهنگ‌ساز با تغییر و تکرار این الگوها حس انتظار و تنوع ایجاد می‌کند.',
- 'البته موسیقی را نمی‌توان فقط به عدد تبدیل کرد. احساس، فرهنگ، اجرا و سلیقهٔ شنونده نیز اهمیت دارند. ریاضی ابزاری برای بررسی ساختار است، نه جایگزینی برای تجربهٔ هنری.',
- 'تمرین: یک الگوی چهار ضربی بساز که در آن ضرب اول و سوم قوی و ضرب دوم و چهارم ضعیف باشند. آن را چند بار تکرار کن و سپس الگو را با یک تغییر کوچک دوباره طراحی کن.'
- ]],
- pi:['عدد پی؛ نسبت ثابتی که در همهٔ دایره‌ها دیده می‌شود',[
- 'اگر محیط یک دایره را بر قطر آن تقسیم کنیم، عددی به دست می‌آید که برای همهٔ دایره‌ها یکسان است. این عدد را با حرف یونانی π نشان می‌دهند و مقدار تقریبی آن ۳٫۱۴۱۵۹ است. مستقل بودن این نسبت از اندازهٔ دایره یکی از ویژگی‌های شگفت‌انگیز هندسه است.',
- 'برای آزمایش، دور یک لیوان استوانه‌ای را با نخ اندازه بگیر و سپس قطر دهانهٔ آن را با خط‌کش پیدا کن. محیط را بر قطر تقسیم کن. اندازه‌گیری دقیق دشوار است، اما جواب باید به عدد پی نزدیک باشد. اگر نتیجه خیلی متفاوت بود، احتمالاً در اندازه‌گیری خطا رخ داده است.',
- 'از رابطهٔ محیط = π × قطر و قطر = ۲ × شعاع، فرمول محیط به شکل ۲πr نوشته می‌شود. مساحت دایره نیز πr² است. در این فرمول، شعاع نقش مهمی دارد: اگر شعاع دو برابر شود، محیط دو برابر، اما مساحت چهار برابر می‌شود.',
- 'عدد پی گنگ است؛ یعنی نمی‌توان آن را دقیقاً به صورت کسر دو عدد صحیح نوشت. رقم‌های اعشاری آن بی‌پایان‌اند و الگوی تکراری ثابتی ندارند. برای بیشتر محاسبات مدرسه‌ای، تقریب ۳٫۱۴ کافی است؛ در محاسبات دقیق‌تر از رقم‌های بیشتری استفاده می‌شود.',
- 'چالش: دایره‌ای با شعاع ۳ و دایره‌ای با شعاع ۶ در نظر بگیر. نسبت محیط‌هایشان و نسبت مساحت‌هایشان را حساب کن. چرا این دو نسبت برابر نیستند؟'
- ]],
- probability:['احتمال، شهود و خطای ذهن؛ چرا چند آزمایش کافی نیست؟',[
- 'احتمال راهی برای اندازه‌گیری میزان امکان رخ دادن یک رویداد است. وقتی یک سکهٔ سالم را پرتاب می‌کنیم، دو نتیجهٔ هم‌شانس داریم؛ بنابراین احتمال شیر یک‌دوم است. اما این به معنی آن نیست که در هر دو پرتاب دقیقاً یک شیر می‌آید.',
- 'در آزمایش‌های کم‌تعداد، نتیجه‌ها ممکن است از مقدار نظری فاصله داشته باشند. اگر سکه را چهار بار بیندازیم، ممکن است چهار بار خط بیاید. این اتفاق عجیب نیست؛ احتمال رخدادهای تصادفی در نمونه‌های کوچک نوسان زیادی دارد.',
- 'با افزایش تعداد آزمایش‌ها، فراوانی نسبی معمولاً به احتمال نظری نزدیک‌تر می‌شود. این یک گرایش بلندمدت است، نه تضمینی برای هر مجموعهٔ کوتاه. به همین دلیل در پژوهش‌ها نمونه‌گیری و تعداد مشاهده‌ها اهمیت دارد.',
- 'خطای ذهنی زمانی رخ می‌دهد که از چند تجربهٔ محدود، نتیجه‌ای کلی بگیریم. مثلاً اگر در چند روز بارانی چتر همراه نداشته باشیم، نباید نتیجه بگیریم همیشه باران می‌بارد. داده‌های بیشتر و روش منظم، قضاوت را قابل اعتمادتر می‌کنند.',
- 'فعالیت: یک سکه را ۵۰ بار بینداز و تعداد شیرها را ثبت کن. نسبت شیرها را حساب کن. اگر آزمایش را با ۱۰۰ پرتاب ادامه بدهی، نسبت جدید چه تغییری می‌کند؟ نتیجهٔ خودت را با یک گروه دیگر مقایسه کن.'
- ]]
- };
- window.openArticle=function(key){
-   const box=$('articleDetail'),target=$('articleText'),a=articles[key];if(!box||!target||!a)return;
-   target.innerHTML='';const h=document.createElement('h2');h.textContent=a[0];target.appendChild(h);
-   const meta=document.createElement('p');meta.className='article-reading-meta';meta.textContent='مطالعهٔ مفهومی · مناسب دانش‌آموزان کنجکاو پایهٔ هشتم';target.appendChild(meta);
-   a[1].forEach((paragraph,i)=>{const h3=document.createElement('h3');h3.textContent=['۱. ایدهٔ اصلی','۲. بررسی دقیق‌تر','۳. ارتباط با ریاضیات','۴. کاربرد و نتیجه','۵. فعالیت و پرسش پایانی'][i]||'ادامهٔ مطلب';const p=document.createElement('p');p.textContent=paragraph;p.style.lineHeight='2.25';target.append(h3,p)});
-   box.classList.add('show');box.scrollIntoView({behavior:'smooth',block:'start'});
- };
-})();
-</script>
-
-<script>
-// MATHEON NEWS v25: reliable manual-news form visibility on desktop and mobile.
-(function(){
- const form=document.getElementById('newsForm');
- const open=document.getElementById('showNewsForm');
- const cancel=document.getElementById('cancelNews');
- const title=document.getElementById('newsTitle');
- if(!form||!open)return;
- form.hidden=true;
- form.style.display='none';
- function showForm(){form.hidden=false;form.style.display='grid';requestAnimationFrame(()=>{form.scrollIntoView({behavior:'smooth',block:'center'});if(title)title.focus({preventScroll:true});});}
- function hideForm(){form.hidden=true;form.style.display='none';}
- open.addEventListener('click',function(e){e.preventDefault();if(form.hidden||form.style.display==='none')showForm();else hideForm();});
- if(cancel)cancel.addEventListener('click',function(e){e.preventDefault();hideForm();});
- form.addEventListener('submit',function(){setTimeout(()=>{if(form.hidden)hideForm();},0);});
- // Restore the intended hidden state after the page's initial scripts have run.
- hideForm();
-})();
-</script>
-
-</body>
-</html>
+function drawFibonacci(){const c=document.getElementById('fibCanvas');if(!c)return;const x=c.getContext('2d'),w=c.
